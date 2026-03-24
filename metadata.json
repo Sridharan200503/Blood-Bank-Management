@@ -1,0 +1,5 @@
+{
+  "name": "Blood Management System",
+  "description": "A comprehensive blood management system to track donors, blood units, hospitals, and requests, including a SQL script generator.",
+  "requestFramePermissions": []
+}
